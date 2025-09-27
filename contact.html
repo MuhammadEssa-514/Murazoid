@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+
+  <!-- Bootstrap 5 CDN -->
+ <link href="img/favicon.png" rel="icon">
+  <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700" rel="stylesheet">
+
+  <!-- Bootstrap CSS File -->
+  <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Libraries CSS Files -->
+  <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+  <link href="lib/animate/animate.min.css" rel="stylesheet">
+  <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+  <!-- Main Stylesheet File -->
+  <link href="css/style.css" rel="stylesheet">
+
+</head>
+<body>  
+
+  <!-- Header section -->
+
+  <header id="header" class="fixed-top">
+    <div class="container">
+      <div class="logo float-left" style="display: flex; align-items: center;">
+        <div style="width: 100%;">
+          <img src="./img/mrzoid logo black.png" alt="head-logo" style="">
+        </div>
+        <a href="#intro" style="font-size: 20px; font-weight: bold;" class="scrollto"><span style="color: orange;">MURA</span>ZOID </a>
+      </div>
+      <nav class="main-nav float-right d-none d-lg-block">
+        <ul>
+          <li class="active"><a href="/">Home</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./portfolio.html">Portfolio</a></li>
+          <li><a href="./contact.html">Contact Us</a></li>
+        </ul>
+      </nav><!-- .main-nav --> 
+    </div>
+  </header>
+  <section id="intro" class="clearfix">
+    <h1 style="text-align: center; color: white; font-weight: bold; font-size: clamp(1.5rem, 5vw, 3rem); padding: 1rem;">
+      Contact <span style="color: #FF9A00;">Us</span> 
+    </h1>
+    <!-- <p style="text-align: center; color: white;" >Learn more about who we are and what we do</p> -->
+  
+    
+    
+      </section><!-- #intro -->
+
+
+<main>
+        <!--==========================
+      Contact Section
+    ============================-->
+    <section id="contact">
+        <div class="container-fluid">
+  
+          <div class="section-header">
+            <h3>Get in Touch with <b>Murazoid</b></h3>
+            <p>Have a question, project, or idea? Murazoid is just a message away. Let’s build something great together.</p>
+          </div>
+  
+          <div class="row wow fadeInUp">
+  
+            <div class="col-lg-6">
+             
+              <div class="map mb-4 mb-lg-0">
+                <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1303.626258411122!2d74.3808746!3d35.9192202!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e649005d4d5ea1%3A0x5f021fbbed25a2a!2sTechever%20Solutions!5e0!3m2!1sen!2s!4v1681234567890" 
+
+                  width="100%" 
+                  height="312" 
+                  style="border:0;" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+              
+            </div>
+  
+            <div class="col-lg-6">
+              <div class="row">
+                <div class="col-md-5 info">
+                  <i class="ion-ios-location-outline"></i>
+                  <p>Galleria Market Near Super Market
+                    Daneyore Giligit</p>
+                </div>
+                <div class="col-md-4 info">
+                  <i class="ion-ios-email-outline"></i>
+                  <p>murazoid.org@gmail.com</p>
+                </div>
+                <div class="col-md-3 info">
+                  <i class="ion-ios-telephone-outline"></i>
+                  <p>+92 3480412665</p>
+                </div>
+              </div>
+  
+              <div class="form">
+                <div id="sendmessage">Your message has been sent. Thank you!</div>
+                <div id="errormessage"></div>
+   <!-- EmailJS SDK -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+<!-- EmailJS Form -->
+<form id="contact-form" class="contactForm">
+  <div class="form-row">
+    <div class="form-group col-lg-6">
+      <input type="text" name="first_name" class="form-control" placeholder="First Name" required />
+    </div>
+    <div class="form-group col-lg-6">
+      <input type="text" name="last_name" class="form-control" placeholder="Last Name" />
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-group col-lg-6">
+      <input type="email" name="email" class="form-control" placeholder="Email" required />
+    </div>
+    <div class="form-group col-lg-6">
+      <input type="text" name="mobile" class="form-control" placeholder="Mobile Number" required />
+    </div>
+  </div>
+
+
+  <div class="form-row">
+  <!-- NEW SERVICE DROPDOWN -->
+
+  <div class="form-group col-lg-6">
+    <select style="color: gray;" name="service" class="form-control" required>
+      <option value="" disabled selected>Select a Service</option>
+      <option value="Web Development">Web Development</option>
+      <option value="Web & UI Design">Web & UI Design</option>
+      <option value="App Development">App Development</option>
+      <option value="E-commerce Solutions">E-commerce Solutions</option>
+      <option value="Digital Marketing">Digital Marketing</option>
+      <option value="Branding">Branding</option>
+      <option value="Video Editing">Video Editing</option>
+      <option value="Graphic Design">Graphic Design</option>
+    </select>
+  </div>
+
+  <div class="form-group col-lg-6">
+    <input type="text" name="address" class="form-control" placeholder="Address" required />
+  </div>
+  </div>
+
+  <div class="form-group">
+    <textarea name="message" class="form-control" rows="5" placeholder="Message" required></textarea>
+  </div>
+
+  <div class="text-center" style="color: #FF9A00;">
+    <button type="submit">Send Message</button>
+  </div>
+</form>
+
+
+              </div>
+            </div>
+  
+          </div>
+  
+        </div>
+      </section><!-- #contact -->
+</main>
+
+
+<!--==========================
+    Footer
+  ============================-->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-4 col-md-6 footer-info " ">
+            <div class="footer-logo" style="margin-left:14% ;" >
+            <img src="./img/mrzoidlogo white.png" alt="" style="width: 40%;  ">
+            </div>
+            <h3>MURAZOID</h3>
+            <!-- <p>Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies darta donna mare fermentum iaculis eu non diam phasellus. Scelerisque felis imperdiet proin fermentum leo. Amet volutpat consequat mauris nunc congue.</p> -->
+            <p>Innovating for a smarter future. At Murazoid, we’re committed to delivering quality, creativity, and cutting-edge solutions that make a difference. Driven by passion, powered by technology.</p>
+          </div>
+
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+           
+
+          <li class="active"><a href="/index.html">Home</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./product.html">Product</a></li>
+          <li><a href="./portfolio.html">Portfolio</a></li>
+         
+           </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-contact">
+            <h4>Contact Us</h4>
+            
+             <div class="contact-details">
+    <div class="contact-item">
+      <i class="ion-ios-location-outline"></i>
+      <p>Galleria Market Near<br>Super Market<br>Daneyore Giligit</p>
+    </div>
+    <div class="contact-item">
+      <i class="ion-ios-telephone-outline"></i>
+      <p>+92 3480412665</p>
+    </div>
+    <div class="contact-item">
+      <i class="ion-ios-email-outline"></i>
+      <p>murazoid.org@gmail.com</p>
+    </div>
+  </div>
+
+            <div class="footer-icons">
+              <a href="//www.x.com/murazoid" class="twitter"><b class="fa-brands fa-x-twitter">X</b></a>
+              <a href="https://www.facebook.com/murazoid" class=""><i class="fa fa-facebook"></i></a>
+              <a href="https://www.instagram/murazoid_" class="instagram"><i class="fa fa-instagram"></i></a>
+              <a href="#" class="linkedin"><i class="fa fa-linkedin"></i></a>
+            </div>
+
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-newsletter">
+            <h4>Our Newsletter</h4>
+            <p>Stay ahead with Murazoid! Subscribe to our newsletter and get the latest updates, exclusive insights, special offers, and expert tips delivered straight to your inbox. Be the first to know what’s new — join the Murazoid community</p>
+            <form action="" method="post">
+              <input type="email" name="email"><input type="submit"  value="Subscribe">
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong>MuraZoid</strong>. All Rights Reserved
+      </div>
+      <div class="credits">
+        Designed by <a href="/index.html">MuraZoid</a>
+      </div>
+    </div>
+  </footer><!-- #footer -->
+  <a href="https://wa.me/923173378315" target="_blank" class="whatsapp-logo"><i class="fa fa-whatsapp"></i></a>
+
+  <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+  <!-- Uncomment below i you want to use a preloader -->
+  <!-- <div id="preloader"></div> -->
+
+  <!-- JavaScript Libraries -->
+  <script src="lib/jquery/jquery.min.js"></script>
+  <script src="lib/jquery/jquery-migrate.min.js"></script>
+  <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="lib/easing/easing.min.js"></script>
+  <script src="lib/mobile-nav/mobile-nav.js"></script>
+  <script src="lib/wow/wow.min.js"></script>
+  <script src="lib/waypoints/waypoints.min.js"></script>
+  <script src="lib/counterup/counterup.min.js"></script>
+  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="lib/isotope/isotope.pkgd.min.js"></script>
+  <script src="lib/lightbox/js/lightbox.min.js"></script>
+  <!-- Contact Form JavaScript File -->
+  <script src="contactform/contactform.js"></script>
+
+  <!-- Template Main Javascript File -->
+  <script src="/js/main.js"></script>
+  <script>
+  $(document).ready(function () {
+    $(".team-slider").owlCarousel({
+      loop: true,
+      margin: 10,
+      nav: true,
+      dots: true,
+      autoplay: true,
+      autoplayTimeout: 3000,
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 2
+        },
+        1024: {
+          items: 3
+        }
+      }
+    });
+  });
+</script>
+<!-- EmailJS SDK -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  // Initialize EmailJS (replace YOUR_PUBLIC_KEY)
+  (function () {
+    emailjs.init("C324sZL0xWsyLgRON"); // e.g., emailjs.init("yC8k...xyz");
+  })();
+
+  // Handle form submission
+  document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const form = this;
+
+    // Add current time manually for `{{time}}` variable
+    const now = new Date();
+    const time = now.toLocaleString();
+
+    const formData = {
+      first_name: form.first_name.value,
+      last_name: form.last_name.value,
+      email: form.email.value,
+      mobile: form.mobile.value,
+      address: form.address.value,
+      message: form.message.value,
+      time: time,
+    };
+
+    emailjs.send("service_900ahxg", "template_8s5ohdk", formData)
+      .then(() => {
+        alert("Message sent successfully!");
+        form.reset();
+      })
+      .catch((error) => {
+        console.error("EmailJS Error:", error);
+        alert("Failed to send message. Please try again.");
+      });
+  });
+</script> -->
+
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  // Init EmailJS with your Public Key
+  (function () {
+    emailjs.init("C324sZL0xWsyLgRON"); // Replace with your EmailJS Public Key
+  })();
+
+  // Form submission
+  document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    emailjs.sendForm("service_900ahxg", "template_8s5ohdk", this)
+      .then(function () {
+        alert("Message sent successfully!");
+      }, function (error) {
+        console.error("FAILED...", error);
+        alert("Failed to send message. Please try again.");
+      });
+  });
+</script>
+
+
+
+</body>
+</html>
